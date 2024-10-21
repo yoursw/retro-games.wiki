@@ -7,8 +7,10 @@
 ### 6502 ASM
   * [Interactive 6502 ASM Tutorial](https://skilldrick.github.io/easy6502/)
   * [Emulator Tooling](http://www.6502.org/tools/emu/)
-  * [GeckOS](http://www.6502.org/users/andre/osa/index.html)
+  * [NESDev Tooling](https://www.nesdev.org/wiki/Emulators)
 ### Rust
   * [Rust NES DSL](https://www.youtube.com/watch?v=hs-MrEoOX5Y)
 ### Console Documentation
   * [NES Programming Guide](https://www.nesdev.org/wiki/Programming_guide)
+### Interesting Tech
+  * [GeckOS](http://www.6502.org/users/andre/osa/index.html)
