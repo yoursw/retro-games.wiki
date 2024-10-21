@@ -20,4 +20,4 @@
 
 ## Binary / Hexadecimal
 
-* [Binary & Hexadecimal Demistifyed](https://youtu.be/a8eKbrcBYPM?si=1ulEmifcsYgt0oQf)
+* [Binary & Hexadecimal Demystified](https://youtu.be/a8eKbrcBYPM?si=1ulEmifcsYgt0oQf)
