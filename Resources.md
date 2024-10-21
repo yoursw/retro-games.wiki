@@ -3,6 +3,10 @@
 ## Open Hardware
 * [OpenTendo](https://github.com/Redherring32/OpenTendo)
 
+## Libraries
+
+* [CROSS LIB](https://github.com/Fabrizio-Caruso/CROSS-LIB)
+
 ## Development Resources
 ### 6502 ASM
   * [Interactive 6502 ASM Tutorial](https://skilldrick.github.io/easy6502/)
