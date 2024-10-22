@@ -25,3 +25,4 @@
 ## Binary / Hexadecimal
 
 * [Binary & Hexadecimal Demystified](https://youtu.be/a8eKbrcBYPM?si=1ulEmifcsYgt0oQf)
+* [NAND to Tetris](https://www.coursera.org/learn/build-a-computer/home/welcome)
